@@ -1,0 +1,18 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.TerrainSystemConfig.cpp.obj": [
+			"TerrainManager.gen.cpp.obj",
+			"TerrainSystemConfig.init.gen.cpp.obj",
+			"ARCGisSystem.cpp.obj",
+			"ARCGIS_Tileset_Asset.cpp.obj",
+			"Blank_3D_Tileset.cpp.obj",
+			"CesiumION_3D_Tileset.cpp.obj",
+			"CesiumSystem.cpp.obj",
+			"TerrainAssets.cpp.obj",
+			"TerrainManager.cpp.obj",
+			"TerrainSystem.cpp.obj",
+			"TerrainSystemConfig.cpp.obj"
+		]
+	}
+}
